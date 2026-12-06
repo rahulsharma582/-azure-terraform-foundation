@@ -1,0 +1,9 @@
+name_prefix = "portfolio"
+environment = "uat"
+location    = "Central India"
+tags = {
+  owner       = "platform-team"
+  environment = "uat"
+  project     = "cloud-foundation"
+  managed_by  = "terraform"
+}
