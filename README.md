@@ -36,10 +36,18 @@ flowchart TD
 ```text
 .
 ├── modules/
-│   └── resource-group/
+│   ├── resource-group/
+│   │   ├── main.tf
+│   │   ├── variables.tf
+│   │   └── outputs.tf
+│   └── networking/
 │       ├── main.tf
 │       ├── variables.tf
 │       └── outputs.tf
+├── environments/
+│   ├── dev/terraform.tfvars.example
+│   ├── uat/terraform.tfvars.example
+│   └── prod/terraform.tfvars.example
 ├── .gitignore
 ├── main.tf
 ├── providers.tf
