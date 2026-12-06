@@ -1,0 +1,9 @@
+name_prefix = "portfolio"
+environment = "dev"
+location    = "Central India"
+tags = {
+  owner       = "replace-with-team"
+  environment = "dev"
+  project     = "cloud-platform"
+  managed_by  = "terraform"
+}
